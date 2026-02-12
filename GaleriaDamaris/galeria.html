@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Nuestra Historia ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    background: #f4f1ee;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.intro {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro h1 {
+    font-size: 36px;
+}
+
+.intro p {
+    font-size: 18px;
+    color: #555;
+}
+
+button {
+    padding: 14px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background: #e63946;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d62839;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+.frame {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.message {
+    background: white;
+    margin: 40px auto;
+    max-width: 800px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    line-height: 1.7;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PANTALLA DE INICIO -->
+<div class="intro" id="intro">
+    <h1>Damaris ❤️</h1>
+    <p>Quiero que veamos juntos nuestros recuerdos</p>
+    <button onclick="entrar()">Entrar a nuestra galería 💖</button>
+</div>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div id="contenido" style="display:none;">
+
+<h2>Nuestra galería de recuerdos</h2>
+
+<section class="gallery">
+    <div class="frame">
+        <video autoplay muted loop playsinline controls>
+            <source src="video1.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="frame">
+        <video autoplay muted loop playsinline controls>
+            <source src="video2.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="frame">
+        <video autoplay muted loop playsinline controls>
+            <source src="video3.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
+
+<div class="message">
+    <strong>Damaris:</strong><br><br>
+    Gracias por cada momento, cada risa y cada recuerdo.  
+    Gracias por caminar conmigo y hacer especial lo simple.
+    <br><br>
+    Sigamos construyendo más momentos juntos,  
+    hoy, mañana y siempre.
+    <br><br>
+    <em>Con todo mi amor,<br>
+    Fernando ❤️</em>
+</div>
+
+</div>
+
+<!-- MÚSICA -->
+<audio id="musica" loop>
+    <source src="Ojos Verdes.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function entrar() {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("contenido").style.display = "block";
+    const musica = document.getElementById("musica");
+    musica.volume = 0.6;
+    musica.play();
+}
+</script>
+
+</body>
+</html>
